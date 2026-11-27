@@ -18,7 +18,6 @@ Bu projede **STM32F103RBT6 (Nucleo-F103RB)** mikrodenetleyicisi kullanılarak ha
 | **PA1 (`ADC1_IN1`)** | Analog Giriş (12-bit ADC) | $10\text{ k}\Omega$ Potansiyometre Orta Ucu |
 | **PA0 (`TIM2_CH1`)** | PWM Çıkışı (1 kHz) | $330\ \Omega$ Direnç + Yeşil LED |
 | **3.3V / GND** | Besleme ve Referans | Potansiyometre Sabit Uçları & LED Katodu |
-| **PA13 / PA14** | SWDIO / SWCLK | Dahili ST-LINK V2-1 Programlayıcı |
 
 ---
 
